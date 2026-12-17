@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC
+Initial KNN,0.7637,0.5527,0.5749,0.5636,0.7896,0.5351
+Tuned KNN,0.7722,0.5734,0.5535,0.5633,0.8157,0.5828
+Initial Logistic Regression,0.8055,0.6572,0.5588,0.604,0.8421,0.6343
+Tuned Logistic Regression,0.741,0.5078,0.7861,0.617,0.841,0.6334
+Initial Random Forest,0.7871,0.6267,0.4893,0.5495,0.8193,0.6121
+Tuned Random Forest,0.7686,0.5496,0.7112,0.62,0.8371,0.645
